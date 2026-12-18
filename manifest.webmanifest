@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Campus UPC · Mis notas",
+  "short_name": "Campus",
+  "description": "Registro académico personal de Ingeniería Química UPC",
+  "lang": "es",
+  "start_url": "./campus_upc_cuatrimestres_manual.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e3e7fb",
+  "theme_color": "#e3e7fb",
+  "icons": [
+    {
+      "src": "campus-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "campus-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+CAMPUS UPC — instalación en Windows y iPhone
+
+1. Exporta una copia JSON de tu HTML local si ya contiene notas.
+2. Publica TODOS estos archivos juntos en un sitio HTTPS (por ejemplo GitHub Pages).
+3. Abre el enlace publicado. Importa tu JSON en el primer dispositivo antes de iniciar sesión.
+4. Pulsa el icono de nube y entra con el usuario personal creado en Authentication > Users de Supabase. Si hay dos copias distintas, la app pide elegir una.
+5. En iPhone, Safari > Compartir > Añadir a pantalla de inicio. En Windows, Edge > Aplicaciones > Instalar este sitio como aplicación.
+6. Inicia sesión con la misma cuenta en el segundo dispositivo.
+
+El tema y los datos de sesión son locales. Los datos académicos se guardan localmente y se sincronizan cuando hay conexión. La clave publishable es pública; nunca publiques una clave secreta ni una contraseña. No publiques tus copias JSON en el repositorio.
