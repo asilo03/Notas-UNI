@@ -1,4 +1,4 @@
-const CACHE='campus-upc-pwa-v3';
+const CACHE='campus-upc-pwa-v6';
 const APP='./campus_upc_cuatrimestres_manual.html';
 const ASSETS=[APP,'./index.html','./manifest.webmanifest','./campus-icon-180.png','./campus-icon-192.png','./campus-icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(a=>new Request(a,{cache:"reload"})))).then(()=>self.skipWaiting())));
